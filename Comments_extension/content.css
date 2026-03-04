@@ -1,0 +1,4 @@
+.toxi-blur {
+  filter: blur(6px) !important;
+  transition: filter 0.3s ease;
+}

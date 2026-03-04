@@ -1,0 +1,260 @@
+/* General popup */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #e0f2ff, #f0e6ff);
+}
+
+.popup-container {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  min-height: 100vh;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.card-header {
+  background: linear-gradient(to right, #3b82f6, #8b5cf6);
+  color: #fff;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.shield-icon {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px;
+  border-radius: 8px;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.settings-btn {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Content */
+.card-content {
+  padding: 10px 15px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.stat-card {
+  background: #f3f3f3;
+  border-radius: 8px;
+  text-align: center;
+  padding: 8px;
+}
+
+.stat-card.red {
+  color: #dc2626;
+}
+
+.stat-card.green {
+  color: #16a34a;
+}
+
+.stat-number {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+/* Analysis Section */
+.analysis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.analysis-header button {
+  background: #fff;
+  border: 1px solid #3b82f6;
+  border-radius: 6px;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+/* Comment Card */
+.comment-card {
+  background: #fef2f2;
+  border-radius: 8px;
+  border: 1px solid #fca5a5;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.comment-card.red {
+  border-color: #f87171;
+}
+
+.badge {
+  background: #f87171;
+  color: #fff;
+  padding: 2px 6px;
+  font-size: 10px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 4px;
+}
+
+.comment-text.blur {
+  filter: blur(2px);
+  transition: filter 0.3s ease;
+}
+
+.toxicity {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.progress-bar {
+  background: #e5e7eb;
+  border-radius: 6px;
+  height: 6px;
+  overflow: hidden;
+  margin-top: 2px;
+}
+
+.progress {
+  background: #dc2626;
+  height: 100%;
+  width: 0%;
+  transition: width 0.5s ease;
+}
+
+.emotions {
+  margin-top: 4px;
+}
+
+.emotion {
+  display: inline-block;
+  background: #e5e7eb;
+  padding: 2px 6px;
+  font-size: 10px;
+  border-radius: 4px;
+  margin-right: 2px;
+}
+
+.action-card {
+  background: #f3f3f3;
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.action-buttons button {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  padding: 4px;
+  font-size: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Settings */
+.settings-section .setting {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.settings-section .setting input[type="checkbox"] {
+  transform: scale(1.2);
+}
+
+/* Full dashboard button */
+.full-dashboard-btn {
+  width: 100%;
+  background: #3b82f6;
+  color: #fff;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+/* Floating indicator */
+.floating-indicator {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #d1fae5;
+  color: #065f46;
+  border-radius: 20px;
+  padding: 3px 8px;
+  font-size: 12px;
+}
+
+.indicator-dot {
+  width: 6px;
+  height: 6px;
+  background: #16a34a;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}

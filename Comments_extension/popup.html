@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToxiGuard Popup</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup-container">
+      <div class="card">
+        <!-- Header -->
+        <div class="card-header">
+          <div class="header-left">
+            <div class="shield-icon">🛡️</div>
+            <div class="header-text">
+              <div class="card-title">ToxiGuard</div>
+              <div class="subtitle">Real-time Protection Active</div>
+            </div>
+          </div>
+          <button class="settings-btn">⚙️</button>
+        </div>
+
+        <!-- Content -->
+        <div class="card-content">
+          <!-- Quick Stats -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number" id="analyzed-count">0</div>
+              <div class="stat-label">Analyzed</div>
+            </div>
+            <div class="stat-card red">
+              <div class="stat-number" id="blocked-count">0</div>
+              <div class="stat-label">Blocked</div>
+            </div>
+            <div class="stat-card green">
+              <div class="stat-number" id="safe-count">0</div>
+              <div class="stat-label">Safe</div>
+            </div>
+          </div>
+
+          <hr />
+
+          <!-- Comments Container -->
+          <div id="commentsContainer"></div>
+
+          <hr />
+
+          <!-- Settings -->
+          <div class="settings-section">
+            <div class="setting">
+              <div class="setting-text">
+                <div>Real-time scanning</div>
+                <div class="subtitle">Analyze comments as you browse</div>
+              </div>
+              <input type="checkbox" id="autoScanSwitch" checked />
+            </div>
+            <!-- BLUR TOGGLE -->
+            <div class="setting">
+              <div class="setting-text">
+                <div>Auto-blur toxic comments</div>
+                <div class="subtitle">Hide harmful comments</div>
+              </div>
+              <input type="checkbox" id="blurToggle" checked />
+            </div>
+          </div>
+
+          <button class="full-dashboard-btn">📈 Open Full Dashboard</button>
+        </div>
+
+        <!-- Floating indicator -->
+        <div class="floating-indicator">
+          <div class="indicator-dot"></div>
+          <span>Protection Active</span>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

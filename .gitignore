@@ -1,0 +1,65 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.python-version
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+**/*_env/
+**/venv/
+**/.venv/
+
+# Logs and temp
+*.log
+logs/
+tmp/
+temp/
+
+# Model artifacts (do not push large trained assets)
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+*.bin
+*.safetensors
+*.pickle
+*.pkl
+*.joblib
+
+# Hugging Face / training outputs
+checkpoint-*/
+runs/
+wandb/
+mlruns/
+
+# Project-specific model directories
+classification_model/content_classifier/
+model/toxic_model_tokenizer/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*

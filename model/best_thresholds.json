@@ -1,0 +1,1 @@
+{"thresholds": [0.83, 0.9, 0.87, 0.9, 0.86, 0.9], "labels": ["toxic", "severe_toxic", "obscene", "threat", "insult", "identity_hate"]}
